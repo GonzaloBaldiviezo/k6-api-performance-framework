@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-08T13:03:50.603Z",
+  "timestamp": "2026-12-09T14:38:38.903Z",
   "profile": "moderate",
   "sourceSummary": "reports/moderate-summary.json",
   "ci": {
-    "runId": "48065406196",
-    "runNumber": "253",
+    "runId": "48325582237",
+    "runNumber": "254",
     "workflow": "Load Tests",
     "ref": "main",
     "sha": "ae8027ef2594ecd46068bf4344d175b9e052863e",
@@ -12,12 +12,12 @@
     "repository": "GonzaloBaldiviezo/k6-api-performance-framework"
   },
   "metrics": {
-    "http_req_duration_p90": 349.6815399,
-    "http_req_duration_p95": 368.2382177,
+    "http_req_duration_p90": 370.56060460000003,
+    "http_req_duration_p95": 387.7630611,
     "http_req_failed_rate": 0,
-    "http_reqs_rate": 9.555264672535106,
+    "http_reqs_rate": 9.606031849161827,
     "checks_rate": 1,
-    "iterations_count": 2006
+    "iterations_count": 2013
   },
   "baseline": {
     "source": "reports/moderate-summary.json",
@@ -31,11 +31,11 @@
     }
   },
   "deltaPct": {
-    "http_req_duration_p90": -36.99681455870218,
-    "http_req_duration_p95": -47.28330810868074,
+    "http_req_duration_p90": -33.234970037223746,
+    "http_req_duration_p95": -44.488146975833295,
     "http_req_failed_rate": 0,
-    "http_reqs_rate": 26.091598325535152,
+    "http_reqs_rate": 26.761523718783277,
     "checks_rate": 0,
-    "iterations_count": 26.242920075519194
+    "iterations_count": 26.68344870988043
   }
 }
